@@ -1,1 +1,2 @@
 this is line1 in file02
+this line 02 in file 02
